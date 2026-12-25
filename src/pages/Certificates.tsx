@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion'
-import { Award, ArrowUpRight } from 'lucide-react'
+import { Award } from 'lucide-react'
 
 const certificates = [
   {
