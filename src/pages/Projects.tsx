@@ -17,7 +17,7 @@ const projects = [
       'An AI-powered skin analysis platform featuring personalised routine recommendations, product analysis, a skin journal and an AI assistant.',
     technologies: ['React.js', 'TypeScript', 'HTML', 'CSS', 'AI'],
     sourceLink: 'https://github.com/bhavana153-ba/NeoSkin',
-    liveLink: '',
+    liveLink: 'https://neo-skin-wyih.vercel.app',
     featured: true
   },
   {
