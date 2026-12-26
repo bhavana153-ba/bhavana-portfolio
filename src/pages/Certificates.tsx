@@ -1,6 +1,7 @@
 
-import { motion } from 'framer-motion'
-import { Award } from 'lucide-react'
+import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import { Award, ExternalLink, X } from 'lucide-react'
 
 const certificates = [
   {
@@ -8,21 +9,24 @@ const certificates = [
     title: 'Artificial Intelligence Fundamentals',
     issuer: 'IBM SkillsBuild',
     date: 'November 2025',
-    category: 'ARTIFICIAL INTELLIGENCE'
+    category: 'ARTIFICIAL INTELLIGENCE',
+    image: '/certificates/ai-fundamentals.jpeg'
   },
   {
     number: '02',
     title: 'AI Skills Passport',
     issuer: 'EY & Microsoft',
     date: '2025',
-    category: 'ARTIFICIAL INTELLIGENCE'
+    category: 'ARTIFICIAL INTELLIGENCE',
+    image: '/certificates/ai-passport.jpeg'
   },
   {
     number: '03',
     title: 'Basics of Data Science',
     issuer: 'UniAthena',
     date: '15 August 2025',
-    category: 'DATA SCIENCE'
+    category: 'DATA SCIENCE',
+    image: '/certificates/data-science.jpeg'
   },
   {
     number: '04',
@@ -30,11 +34,15 @@ const certificates = [
     issuer: 'VKIT – Department of CSE',
     date: '28 October 2025',
     category: 'CYBER SECURITY',
-    note: 'Certificate of Appreciation'
+    note: 'Certificate of Appreciation',
+    image: '/certificates/cyber.jpeg'
   }
 ]
 
 export default function Certificates() {
+  const [selectedCertificate, setSelectedCertificate] =
+    useState<typeof certificates[number] | null>(null)
+
   return (
     <section className="inner-page certificates-page">
 
@@ -87,9 +95,59 @@ export default function Certificates() {
               )}
             </div>
 
+            <button
+              type="button"
+              className="project-link"
+              onClick={() => setSelectedCertificate(certificate)}
+            >
+              View Certificate <ExternalLink size={16} />
+            </button>
+
           </motion.article>
         ))}
       </div>
+
+      <AnimatePresence>
+        {selectedCertificate && (
+          <motion.div
+            className="certificate-modal-backdrop"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setSelectedCertificate(null)}
+          >
+            <motion.div
+              className="certificate-modal"
+              initial={{ opacity: 0, scale: 0.94, y: 15 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.94, y: 15 }}
+              onClick={e => e.stopPropagation()}
+            >
+              <div className="certificate-modal-header">
+                <div>
+                  <h2>{selectedCertificate.title}</h2>
+                  <p>{selectedCertificate.issuer}</p>
+                </div>
+
+                <button
+                  type="button"
+                  className="certificate-close"
+                  aria-label="Close certificate"
+                  onClick={() => setSelectedCertificate(null)}
+                >
+                  <X size={22} />
+                </button>
+              </div>
+
+              <img
+                src={selectedCertificate.image}
+                alt={`${selectedCertificate.title} certificate`}
+              />
+
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
     </section>
   )

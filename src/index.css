@@ -26,3 +26,74 @@ a {
   background: #e8c8d0;
   color: #542b3a;
 }
+
+
+.certificate-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(25, 18, 25, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.certificate-modal {
+  width: min(900px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fffafa;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.certificate-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.certificate-modal-header h2 {
+  font-size: 19px;
+  margin: 0 0 5px;
+}
+
+.certificate-modal-header p {
+  margin: 0;
+  color: #82727a;
+}
+
+.certificate-close {
+  border: none;
+  background: #f4eaf0;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.certificate-modal img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 68vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .certificate-modal-backdrop {
+    padding: 12px;
+  }
+
+  .certificate-modal {
+    padding: 14px;
+  }
+}
