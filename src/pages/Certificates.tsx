@@ -36,6 +36,14 @@ const certificates = [
     category: 'CYBER SECURITY',
     note: 'Certificate of Appreciation',
     image: '/cyber.jpeg'
+  },
+  {
+    number: '05',
+    title: 'Java Course - Mastering the Fundamentals',
+    issuer: 'Scaler Topics',
+    date: '26 December 2026',
+    category: 'JAVA PROGRAMMING',
+    image: '/java.png'
   }
 ]
 
