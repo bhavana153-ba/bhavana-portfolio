@@ -10,7 +10,7 @@ const certificates = [
     issuer: 'IBM SkillsBuild',
     date: 'November 2025',
     category: 'ARTIFICIAL INTELLIGENCE',
-    image: '/certificates/ai-fundamentals.jpeg'
+    image: '/ai%20fundamental.jpeg'
   },
   {
     number: '02',
@@ -18,7 +18,7 @@ const certificates = [
     issuer: 'EY & Microsoft',
     date: '2025',
     category: 'ARTIFICIAL INTELLIGENCE',
-    image: '/certificates/ai-passport.jpeg'
+    image: '/ai%20passport.jpeg'
   },
   {
     number: '03',
@@ -26,7 +26,7 @@ const certificates = [
     issuer: 'UniAthena',
     date: '15 August 2025',
     category: 'DATA SCIENCE',
-    image: '/certificates/data-science.jpeg'
+    image: '/data%20science.jpeg'
   },
   {
     number: '04',
@@ -35,7 +35,7 @@ const certificates = [
     date: '28 October 2025',
     category: 'CYBER SECURITY',
     note: 'Certificate of Appreciation',
-    image: '/certificates/cyber.jpeg'
+    image: '/cyber.jpeg'
   }
 ]
 
@@ -48,7 +48,9 @@ export default function Certificates() {
 
       <p className="section-eyebrow">ACHIEVEMENTS & LEARNING</p>
 
-      <h1>My <span>Certificates.</span></h1>
+      <h1>
+        My <span>Certificates.</span>
+      </h1>
 
       <p className="page-intro">
         Every certificate represents a new skill, an opportunity
@@ -64,7 +66,6 @@ export default function Certificates() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: index * 0.12 }}
           >
-
             <div className="certificate-top">
               <div className="certificate-icon">
                 <Award size={22} />
@@ -102,7 +103,6 @@ export default function Certificates() {
             >
               View Certificate <ExternalLink size={16} />
             </button>
-
           </motion.article>
         ))}
       </div>
@@ -142,8 +142,10 @@ export default function Certificates() {
               <img
                 src={selectedCertificate.image}
                 alt={`${selectedCertificate.title} certificate`}
+                onError={e => {
+                  e.currentTarget.alt = 'Certificate image could not be loaded.'
+                }}
               />
-
             </motion.div>
           </motion.div>
         )}
