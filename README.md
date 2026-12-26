@@ -8,7 +8,7 @@ I am passionate about software development, web technologies and artificial inte
 ## 🌐 Live Portfolio
 
 **Visit my website:**  
-https://bhavana-portfolio-deploy.vercel.app/
+https://bhavana-portfolio-3rc.pages.dev/
 
 ## 👩‍💻 About Me
 
@@ -50,7 +50,7 @@ A web application for tracking and managing personal expenses.
 
 - **GitHub:** https://github.com/bhavana153-ba
 - **LinkedIn:** https://www.linkedin.com/in/bhavana-b-a-21a95a37a/
-- **Portfolio:** https://bhavana-portfolio-deploy.vercel.app/
+- **Portfolio:** https://bhavana-portfolio-3rc.pages.dev/
 
 ---
 
