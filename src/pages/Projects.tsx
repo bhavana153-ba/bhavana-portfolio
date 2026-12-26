@@ -53,7 +53,7 @@ const projects = [
       'CSS'
     ],
     sourceLink: 'https://github.com/bhavana153-ba/DataMind',
-    liveLink: 'PASTE_YOUR_DATAMIND_VERCEL_URL_HERE',
+    liveLink: 'https://data-mind-silk.vercel.app',
     featured: true
   }
 ]
