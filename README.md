@@ -1,75 +1,57 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Bhavana B A | Personal Portfolio
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio! I'm **Bhavana B A**, a Computer Science and Engineering student at VKIT, affiliated with Visvesvaraya Technological University (VTU).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am passionate about software development, web technologies and artificial intelligence. This portfolio showcases my skills, projects, education and certifications.
 
-## React Compiler
+## 🌐 Live Portfolio
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Visit my website:**  
+https://bhavana-portfolio-deploy.vercel.app/
 
-## Expanding the ESLint configuration
+## 👩‍💻 About Me
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Computer Science and Engineering Student
+- Interested in Web Development and Artificial Intelligence
+- Passionate about learning new technologies
+- Enjoy building creative and practical projects
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Technologies Used
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- React.js
+- TypeScript
+- HTML5
+- CSS3
+- JavaScript
+- Framer Motion
+- Lucide React
+- Vite
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Featured Projects
 
-```
+### Neo Skin
+An AI-powered platform focused on skin and hair analysis.
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### Personal Expense Tracker
+A web application for tracking and managing personal expenses.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📂 Portfolio Sections
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Home
+- About
+- Skills
+- Projects
+- Certificates
+- Education
+- Contact
 
-```
+## 🔗 Connect With Me
+
+- **GitHub:** https://github.com/bhavana153-ba
+- **LinkedIn:** https://www.linkedin.com/in/bhavana-b-a-21a95a37a/
+- **Portfolio:** https://bhavana-portfolio-deploy.vercel.app/
+
+---
+
+⭐ Thank you for visiting my portfolio!
