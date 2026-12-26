@@ -1,6 +1,12 @@
 
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Code2, Sparkles, ExternalLink, BarChart3 } from 'lucide-react'
+import {
+  ArrowUpRight,
+  Code2,
+  Sparkles,
+  ExternalLink,
+  BarChart3
+} from 'lucide-react'
 
 const projects = [
   {
@@ -20,8 +26,16 @@ const projects = [
     title: 'Personal Expense Tracker',
     description:
       'An elegant personal finance dashboard to track income and expenses, monitor balance, visualise cash flow, search transactions and export financial records.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Recharts', 'CSS', 'LocalStorage'],
-    sourceLink: 'https://github.com/bhavana153-ba/Monea-Personal-Expense-Tracker',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Recharts',
+      'CSS',
+      'LocalStorage'
+    ],
+    sourceLink:
+      'https://github.com/bhavana153-ba/Monea-Personal-Expense-Tracker',
     liveLink: 'https://monea-dashboard-2026.vercel.app/',
     featured: false
   },
@@ -31,9 +45,15 @@ const projects = [
     title: 'DataMind – AI Data Analyst',
     description:
       'An interactive data analytics dashboard that allows users to upload CSV datasets, analyse numerical information, visualise trends, calculate key metrics and ask basic questions about their data.',
-    technologies: ['React.js', 'TypeScript', 'Vite', 'Recharts', 'CSS'],
+    technologies: [
+      'React.js',
+      'TypeScript',
+      'Vite',
+      'Recharts',
+      'CSS'
+    ],
     sourceLink: 'https://github.com/bhavana153-ba/DataMind',
-    liveLink: '',
+    liveLink: 'PASTE_YOUR_DATAMIND_VERCEL_URL_HERE',
     featured: true
   }
 ]
@@ -44,7 +64,9 @@ export default function Projects() {
 
       <p className="section-eyebrow">MY WORK & CREATIONS</p>
 
-      <h1>Featured <span>Projects.</span></h1>
+      <h1>
+        Featured <span>Projects.</span>
+      </h1>
 
       <p className="page-intro">
         A selection of projects where I turn ideas into practical
@@ -54,15 +76,23 @@ export default function Projects() {
       <div className="project-grid">
         {projects.map((project, index) => (
           <motion.article
-            className={`project-card ${project.featured ? 'featured-project' : ''}`}
+            className={`project-card ${
+              project.featured ? 'featured-project' : ''
+            }`}
             key={project.number}
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, delay: index * 0.15 }}
+            transition={{
+              duration: 0.45,
+              delay: index * 0.15
+            }}
           >
 
             <div className="project-top">
-              <span className="project-number">{project.number}</span>
+              <span className="project-number">
+                {project.number}
+              </span>
+
               <span className="project-icon">
                 {project.number === '03' ? (
                   <BarChart3 size={19} />
@@ -74,7 +104,9 @@ export default function Projects() {
               </span>
             </div>
 
-            <p className="project-category">{project.category}</p>
+            <p className="project-category">
+              {project.category}
+            </p>
 
             <h2>{project.title}</h2>
 
@@ -89,12 +121,13 @@ export default function Projects() {
             </div>
 
             <div className="project-actions">
+
               {project.liveLink && (
                 <a
                   className="project-link"
                   href={project.liveLink}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                 >
                   Live Demo <ExternalLink size={16} />
                 </a>
@@ -105,11 +138,12 @@ export default function Projects() {
                   className="project-link"
                   href={project.sourceLink}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                 >
                   Source Code <ArrowUpRight size={16} />
                 </a>
               )}
+
             </div>
 
           </motion.article>
