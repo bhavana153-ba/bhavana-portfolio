@@ -30,7 +30,7 @@ export default function Home() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.2 }}
         >
-          Computer Science Student & Aspiring Developer
+          Computer Science and Engineering Student | Aspiring Developer
         </motion.h2>
 
         <motion.p
@@ -39,10 +39,13 @@ export default function Home() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
         >
-          I'm passionate about technology, creative ideas and
-          building meaningful digital experiences. I enjoy
-          learning new skills, exploring software development
-          and turning ideas into reality.
+          I'm Bhavana B A, a Computer Science and Engineering
+          student at VKIT, affiliated with Visvesvaraya
+          Technological University (VTU). I'm passionate about
+          software development, web technologies and artificial
+          intelligence. I enjoy building creative projects,
+          exploring new technologies and continuously improving
+          my technical skills.
         </motion.p>
 
         <motion.div
