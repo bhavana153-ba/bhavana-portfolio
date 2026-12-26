@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion'
-import { ArrowDown, ArrowUpRight } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, FileText, Download } from 'lucide-react'
 
 export default function Home() {
   return (
@@ -62,6 +62,25 @@ export default function Home() {
           <a href="/contact" className="home-secondary">
             Contact Me
             <ArrowUpRight size={16} />
+          </a>
+
+          <a
+            href="/Bhavana_BA_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="home-secondary"
+          >
+            <FileText size={16} />
+            View Resume
+          </a>
+
+          <a
+            href="/Bhavana_BA_Resume.pdf"
+            download="Bhavana_BA_Resume.pdf"
+            className="home-secondary"
+          >
+            <Download size={16} />
+            Download Resume
           </a>
         </motion.div>
 
