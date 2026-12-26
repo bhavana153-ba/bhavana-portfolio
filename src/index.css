@@ -97,3 +97,31 @@ a {
     padding: 14px;
   }
 }
+
+
+.certificate-card .project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  margin-top: 12px;
+  border: none;
+  background: transparent;
+  color: #963f5d;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.certificate-card .project-link:hover {
+  color: #64263e;
+  text-decoration: underline;
+  gap: 11px;
+}
+
+.certificate-card .project-link svg {
+  width: 15px;
+  height: 15px;
+}
