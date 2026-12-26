@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Code2, Sparkles } from 'lucide-react'
+import { ArrowUpRight, Code2, Sparkles, ExternalLink } from 'lucide-react'
 
 const projects = [
   {
@@ -10,17 +10,19 @@ const projects = [
     description:
       'An AI-powered skin analysis platform featuring personalised routine recommendations, product analysis, a skin journal and an AI assistant.',
     technologies: ['React.js', 'TypeScript', 'HTML', 'CSS', 'AI'],
-    link: 'https://github.com/bhavana153-ba/NeoSkin.git',
+    sourceLink: 'https://github.com/bhavana153-ba/NeoSkin.git',
+    liveLink: '',
     featured: true
   },
   {
     number: '02',
-    category: 'WEB DEVELOPMENT',
+    category: 'PERSONAL FINANCE WEB APPLICATION',
     title: 'Personal Expense Tracker',
     description:
-      'A personal expense tracking website designed to help users organise expenses and understand their spending habits.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    link: '',
+      'An elegant personal finance dashboard to track income and expenses, monitor balance, visualise cash flow, search transactions and export financial records.',
+    technologies: ['React', 'TypeScript', 'Vite', 'Recharts', 'CSS', 'LocalStorage'],
+    sourceLink: 'https://github.com/bhavana153-ba/Monea-Personal-Expense-Tracker',
+    liveLink: 'https://monea-dashboard-2026.vercel.app/',
     featured: false
   }
 ]
@@ -69,16 +71,29 @@ export default function Projects() {
               ))}
             </div>
 
-            {project.link && (
-              <a
-                className="project-link"
-                href={project.link}
-                target="_blank"
-                rel="noreferrer"
-              >
-                View source code <ArrowUpRight size={16} />
-              </a>
-            )}
+            <div className="project-actions">
+              {project.liveLink && (
+                <a
+                  className="project-link"
+                  href={project.liveLink}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Live Demo <ExternalLink size={16} />
+                </a>
+              )}
+
+              {project.sourceLink && (
+                <a
+                  className="project-link"
+                  href={project.sourceLink}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Source Code <ArrowUpRight size={16} />
+                </a>
+              )}
+            </div>
 
           </motion.article>
         ))}
