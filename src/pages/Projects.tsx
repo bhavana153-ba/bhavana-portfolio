@@ -8,7 +8,7 @@ const projects = [
     category: 'AI-POWERED WEB APPLICATION',
     title: 'Neo Skin',
     description:
-      'An AI-powered skin and hair analysis platform featuring personalised routine recommendations, product analysis, a skin journal and an AI assistant.',
+      'An AI-powered skin analysis platform featuring personalised routine recommendations, product analysis, a skin journal and an AI assistant.',
     technologies: ['React.js', 'TypeScript', 'HTML', 'CSS', 'AI'],
     link: 'https://github.com/bhavana153-ba/NeoSkin.git',
     featured: true
