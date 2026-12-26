@@ -1,24 +1,9 @@
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/about</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/projects</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/skills</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/certificates</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/education</loc>
-  </url>
-  <url>
-    <loc>https://bhavana-portfolio-deploy.vercel.app/contact</loc>
-  </url>
+﻿<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/about</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/projects</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/skills</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/certificates</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/education</loc></url>
+  <url><loc>https://bhavana-portfolio-3rc.pages.dev/contact</loc></url>
 </urlset>

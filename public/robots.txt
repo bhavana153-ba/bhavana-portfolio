@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://bhavana-portfolio-deploy.vercel.app/sitemap.xml
+Sitemap: https://bhavana-portfolio-3rc.pages.dev/sitemap.xml
