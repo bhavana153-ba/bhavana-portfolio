@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Code2, Sparkles, ExternalLink } from 'lucide-react'
+import { ArrowUpRight, Code2, Sparkles, ExternalLink, BarChart3 } from 'lucide-react'
 
 const projects = [
   {
@@ -10,7 +10,7 @@ const projects = [
     description:
       'An AI-powered skin analysis platform featuring personalised routine recommendations, product analysis, a skin journal and an AI assistant.',
     technologies: ['React.js', 'TypeScript', 'HTML', 'CSS', 'AI'],
-    sourceLink: 'https://github.com/bhavana153-ba/NeoSkin.git',
+    sourceLink: 'https://github.com/bhavana153-ba/NeoSkin',
     liveLink: '',
     featured: true
   },
@@ -24,6 +24,17 @@ const projects = [
     sourceLink: 'https://github.com/bhavana153-ba/Monea-Personal-Expense-Tracker',
     liveLink: 'https://monea-dashboard-2026.vercel.app/',
     featured: false
+  },
+  {
+    number: '03',
+    category: 'DATA ANALYTICS WEB APPLICATION',
+    title: 'DataMind – AI Data Analyst',
+    description:
+      'An interactive data analytics dashboard that allows users to upload CSV datasets, analyse numerical information, visualise trends, calculate key metrics and ask basic questions about their data.',
+    technologies: ['React.js', 'TypeScript', 'Vite', 'Recharts', 'CSS'],
+    sourceLink: 'https://github.com/bhavana153-ba/DataMind',
+    liveLink: '',
+    featured: true
   }
 ]
 
@@ -53,7 +64,13 @@ export default function Projects() {
             <div className="project-top">
               <span className="project-number">{project.number}</span>
               <span className="project-icon">
-                {project.featured ? <Sparkles size={19} /> : <Code2 size={19} />}
+                {project.number === '03' ? (
+                  <BarChart3 size={19} />
+                ) : project.featured ? (
+                  <Sparkles size={19} />
+                ) : (
+                  <Code2 size={19} />
+                )}
               </span>
             </div>
 
