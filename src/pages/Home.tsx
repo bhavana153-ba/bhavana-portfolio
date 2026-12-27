@@ -14,6 +14,7 @@ export default function Home() {
   return (
     <section className="home-page home-editorial">
 
+      {/* TOP LABEL */}
       <motion.div
         className="home-edition-label"
         initial={{ opacity: 0, y: 10 }}
@@ -27,6 +28,7 @@ export default function Home() {
 
       <div className="home-editorial-layout">
 
+        {/* LEFT SIDE — INTRODUCTION */}
         <div className="home-editorial-main">
 
           <motion.p
@@ -44,8 +46,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            Bhavana
-            <span>B A.</span>
+            Bhavana <span>B A.</span>
           </motion.h1>
 
           <motion.div
@@ -55,7 +56,7 @@ export default function Home() {
             transition={{ delay: 0.35 }}
           >
             <Sparkles size={17} />
-            <span>CS & ENGINEERING STUDENT</span>
+            <span>COMPUTER SCIENCE & ENGINEERING STUDENT</span>
           </motion.div>
 
           <motion.p
@@ -73,6 +74,7 @@ export default function Home() {
             project I build.
           </motion.p>
 
+          {/* CREATIVE ACTION BUTTONS */}
           <motion.div
             className="home-editorial-actions"
             initial={{ opacity: 0, y: 15 }}
@@ -92,6 +94,7 @@ export default function Home() {
             </a>
           </motion.div>
 
+          {/* SOCIAL LINKS */}
           <motion.div
             className="home-editorial-socials"
             initial={{ opacity: 0 }}
@@ -121,19 +124,31 @@ export default function Home() {
 
         </div>
 
+        {/* RIGHT SIDE — ILLUSTRATION AND CREATIVE PANEL */}
         <motion.aside
           className="home-editorial-side"
           initial={{ opacity: 0, x: 25 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.25 }}
         >
+
           <div className="home-side-top">
             <span>01 — A LITTLE ABOUT MY JOURNEY</span>
             <span>✳</span>
           </div>
 
+          {/* YOUR ORIGINAL BANNER IMAGE */}
+          <div className="home-banner-frame">
+            <img
+              src="/bhavana-banner.png"
+              alt="Illustration of Bhavana working on her laptop"
+              className="home-banner-image"
+            />
+          </div>
+
           <div className="home-side-statement">
             <span className="home-side-small">CURRENTLY</span>
+
             <h2>
               Learning.
               <br />
@@ -148,6 +163,7 @@ export default function Home() {
               <span className="home-side-small">FOCUS AREAS</span>
               <p>Development · AI · Technology</p>
             </div>
+
             <span className="home-side-number">01/03</span>
           </div>
 
@@ -155,12 +171,14 @@ export default function Home() {
 
       </div>
 
+      {/* BOTTOM RESUME LINKS */}
       <motion.div
         className="home-bottom-strip"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.8 }}
       >
+
         <div className="home-resume-actions">
 
           <a
@@ -187,6 +205,7 @@ export default function Home() {
           SCROLL TO DISCOVER
           <ArrowDown size={15} />
         </a>
+
       </motion.div>
 
     </section>

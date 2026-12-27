@@ -32,7 +32,13 @@ const navigation = [
   { name: 'Contact', path: '/contact' }
 ]
 
-function Loader() {
+function Loader({ onComplete }: { onComplete: () => void }) {
+  useEffect(() => {
+    const timer = window.setTimeout(onComplete, 3000)
+
+    return () => window.clearTimeout(timer)
+  }, [onComplete])
+
   return (
     <motion.div
       className="intro-loader"
@@ -49,26 +55,43 @@ function Loader() {
         WELCOME TO MY WORLD
       </motion.span>
 
+      <motion.div
+        className="loader-image-wrap"
+        initial={{ opacity: 0, scale: 0.85, y: 20 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.2 }}
+      >
+        <img
+          src="/bhavana-banner.png"
+          alt="Bhavana working on her laptop"
+          className="loader-banner-image"
+        />
+      </motion.div>
+
       <motion.h1
         initial={{ opacity: 0, y: 25 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.9, delay: 0.3 }}
+        transition={{ duration: 0.9, delay: 0.35 }}
       >
         BHAVANA B A<span>.</span>
       </motion.h1>
 
-      <p>CREATIVE MIND. TECH ENTHUSIAST.</p>
+      <motion.p
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.5 }}
+      >
+        CREATIVE MIND. TECH ENTHUSIAST.
+      </motion.p>
 
+      {/* Horizontal loading line */}
       <div className="loader-track">
-        <motion.div
-          className="loader-progress"
-          initial={{ width: '0%' }}
-          animate={{ width: '100%' }}
-          transition={{ duration: 2.2, ease: 'easeInOut' }}
-        />
+        <div className="loader-progress" />
       </div>
 
-      <span className="loader-caption">LOADING PORTFOLIO</span>
+      <span className="loader-caption">
+        PLEASE WAIT...
+      </span>
     </motion.div>
   )
 }
@@ -77,22 +100,19 @@ function Layout() {
   const location = useLocation()
   const [loading, setLoading] = useState(true)
 
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      setLoading(false)
-    }, 2600)
-
-    return () => window.clearTimeout(timer)
-  }, [])
+  const handleLoadingComplete = () => {
+    setLoading(false)
+  }
 
   return (
     <>
       <AnimatePresence>
-        {loading && <Loader />}
+        {loading && (
+          <Loader onComplete={handleLoadingComplete} />
+        )}
       </AnimatePresence>
 
       <div className="site-wrapper">
-
         <header className="site-header">
           <Link to="/" className="brand">
             Bhavzz.
@@ -156,7 +176,6 @@ function Layout() {
           <span>© 2026 Bhavana B A</span>
           <span>Designed with creativity & curiosity.</span>
         </footer>
-
       </div>
     </>
   )

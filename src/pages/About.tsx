@@ -40,7 +40,7 @@ export default function About() {
           />
 
           <span className="about-photo-caption">
-            THE PERSON BEHIND B_153
+            THE PERSON BEHIND BHAVZZ
           </span>
         </motion.div>
 
