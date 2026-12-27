@@ -5,8 +5,8 @@ import {
   ArrowDown,
   FileText,
   Download,
-  Github,
-  Linkedin,
+  Code2,
+  BriefcaseBusiness,
   Sparkles
 } from 'lucide-react'
 
@@ -103,7 +103,7 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              <Github size={17} />
+              <Code2 size={17} />
               GitHub
               <ArrowUpRight size={13} />
             </a>
@@ -113,7 +113,7 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              <Linkedin size={17} />
+              <BriefcaseBusiness size={17} />
               LinkedIn
               <ArrowUpRight size={13} />
             </a>
@@ -162,6 +162,7 @@ export default function Home() {
         transition={{ delay: 0.8 }}
       >
         <div className="home-resume-actions">
+
           <a
             href="/Bhavana_BA_Resume.pdf"
             target="_blank"
@@ -179,6 +180,7 @@ export default function Home() {
             <Download size={16} />
             Download CV
           </a>
+
         </div>
 
         <a href="/about" className="home-next-section">
