@@ -1,133 +1,191 @@
 
 import { motion } from 'framer-motion'
-import { ArrowDown, ArrowUpRight, FileText, Download } from 'lucide-react'
+import {
+  ArrowUpRight,
+  ArrowDown,
+  FileText,
+  Download,
+  Github,
+  Linkedin,
+  Sparkles
+} from 'lucide-react'
 
 export default function Home() {
   return (
-    <section className="home-page">
+    <section className="home-page home-editorial">
 
-      {/* LEFT SIDE — INTRODUCTION */}
-      <div className="home-content">
+      <motion.div
+        className="home-edition-label"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+      >
+        <span className="home-live-dot" />
+        PORTFOLIO · 2026
+        <span className="home-label-line" />
+        BENGALURU, INDIA
+      </motion.div>
 
-        <motion.p
-          className="home-eyebrow"
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
+      <div className="home-editorial-layout">
+
+        <div className="home-editorial-main">
+
+          <motion.p
+            className="home-eyebrow"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.2 }}
+          >
+            HELLO THERE, I'M
+          </motion.p>
+
+          <motion.h1
+            className="home-editorial-title"
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7 }}
+          >
+            Bhavana
+            <span>B A.</span>
+          </motion.h1>
+
+          <motion.div
+            className="home-role-line"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.35 }}
+          >
+            <Sparkles size={17} />
+            <span>CS & ENGINEERING STUDENT</span>
+          </motion.div>
+
+          <motion.p
+            className="home-description"
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.45 }}
+          >
+            Curious mind. Creative thinker. Aspiring developer.
+
+            I'm passionate about software development, web
+            technologies and artificial intelligence. I enjoy
+            turning ideas into practical digital experiences,
+            exploring new technologies and growing with every
+            project I build.
+          </motion.p>
+
+          <motion.div
+            className="home-editorial-actions"
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.6 }}
+          >
+            <a href="/projects" className="home-discover-button">
+              <span>Explore my work</span>
+              <span className="home-button-icon">
+                <ArrowUpRight size={19} />
+              </span>
+            </a>
+
+            <a href="/about" className="home-about-link">
+              Get to know me
+              <ArrowUpRight size={15} />
+            </a>
+          </motion.div>
+
+          <motion.div
+            className="home-editorial-socials"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.75 }}
+          >
+            <a
+              href="https://github.com/bhavana153-ba"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Github size={17} />
+              GitHub
+              <ArrowUpRight size={13} />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/bhavana-b-a-21a95a37a/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Linkedin size={17} />
+              LinkedIn
+              <ArrowUpRight size={13} />
+            </a>
+          </motion.div>
+
+        </div>
+
+        <motion.aside
+          className="home-editorial-side"
+          initial={{ opacity: 0, x: 25 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.25 }}
         >
-          HELLO, WELCOME TO MY PORTFOLIO
-        </motion.p>
+          <div className="home-side-top">
+            <span>01 — A LITTLE ABOUT MY JOURNEY</span>
+            <span>✳</span>
+          </div>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          Hi, I'm <span>Bhavana B A.</span>
-        </motion.h1>
+          <div className="home-side-statement">
+            <span className="home-side-small">CURRENTLY</span>
+            <h2>
+              Learning.
+              <br />
+              Building.
+              <br />
+              <em>Becoming.</em>
+            </h2>
+          </div>
 
-        <motion.h2
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.2 }}
-        >
-          Computer Science and Engineering Student | Aspiring Developer
-        </motion.h2>
+          <div className="home-side-bottom">
+            <div>
+              <span className="home-side-small">FOCUS AREAS</span>
+              <p>Development · AI · Technology</p>
+            </div>
+            <span className="home-side-number">01/03</span>
+          </div>
 
-        <motion.p
-          className="home-description"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.3 }}
-        >
-          I'm Bhavana B A, a Computer Science and Engineering
-          student at VKIT, affiliated with Visvesvaraya
-          Technological University (VTU). I'm passionate about
-          software development, web technologies and artificial
-          intelligence. I enjoy building creative projects,
-          exploring new technologies and continuously improving
-          my technical skills.
-        </motion.p>
+        </motion.aside>
 
-        <motion.div
-          className="home-actions"
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4 }}
-        >
-          <a href="/projects" className="home-primary">
-            Explore My Projects
-            <ArrowUpRight size={17} />
-          </a>
+      </div>
 
-          <a href="/contact" className="home-secondary">
-            Contact Me
-            <ArrowUpRight size={16} />
-          </a>
-
+      <motion.div
+        className="home-bottom-strip"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.8 }}
+      >
+        <div className="home-resume-actions">
           <a
             href="/Bhavana_BA_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="home-secondary"
           >
             <FileText size={16} />
             View Resume
+            <ArrowUpRight size={14} />
           </a>
 
           <a
             href="/Bhavana_BA_Resume.pdf"
             download="Bhavana_BA_Resume.pdf"
-            className="home-secondary"
           >
             <Download size={16} />
-            Download Resume
+            Download CV
           </a>
-        </motion.div>
+        </div>
 
-        <motion.div
-          className="home-socials"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.5 }}
-        >
-          <a
-            href="https://github.com/bhavana153-ba"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/bhavana-b-a-21a95a37a/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-        </motion.div>
-
-      </div>
-
-      {/* RIGHT SIDE — YOUR ILLUSTRATION */}
-      <motion.div
-        className="home-visual"
-        initial={{ opacity: 0, x: 30 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-      >
-        <img
-          src="/bhavana-banner.png"
-          alt="Illustration of Bhavana working on her laptop"
-          className="banner-illustration"
-        />
+        <a href="/about" className="home-next-section">
+          SCROLL TO DISCOVER
+          <ArrowDown size={15} />
+        </a>
       </motion.div>
-
-      {/* BOTTOM LINK */}
-      <a href="/about" className="home-scroll">
-        DISCOVER MORE
-        <ArrowDown size={15} />
-      </a>
 
     </section>
   )

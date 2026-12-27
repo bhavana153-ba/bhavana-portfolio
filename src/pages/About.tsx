@@ -21,18 +21,72 @@ const qualities = [
 
 export default function About() {
   return (
-    <section className="inner-page">
-      <p className="section-eyebrow">GET TO KNOW ME</p>
+    <section className="inner-page about-page">
 
-      <h1>About <span>Me.</span></h1>
+      <p className="section-eyebrow">A LITTLE INTRODUCTION</p>
 
-      <p className="page-intro">
-        Hello! I'm Bhavana B A, a Computer Science and Engineering
-        student interested in software development and emerging
-        technologies. I enjoy exploring new ideas, learning programming
-        languages and developing projects that combine creativity
-        with practical problem-solving.
-      </p>
+      <div className="about-hero">
+
+        <motion.div
+          className="about-photo-wrap"
+          initial={{ opacity: 0, x: -30 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.7 }}
+        >
+          <img
+            src="/bhavana.jpg"
+            alt="Bhavana B A"
+            className="about-photo"
+          />
+
+          <span className="about-photo-caption">
+            THE PERSON BEHIND B_153
+          </span>
+        </motion.div>
+
+        <motion.div
+          className="about-intro-content"
+          initial={{ opacity: 0, x: 30 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.7, delay: 0.15 }}
+        >
+          <span className="about-small-label">
+            HELLO, I'M
+          </span>
+
+          <h1>
+            Bhavana <span>B A.</span>
+          </h1>
+
+          <p className="about-role">
+            Computer Science & Engineering Student
+          </p>
+
+          <div className="about-divider" />
+
+          <p className="about-description">
+            I'm a Computer Science and Engineering student
+            interested in software development and emerging
+            technologies.
+
+            <br /><br />
+
+            I enjoy exploring new ideas, learning programming
+            languages and developing projects that combine
+            creativity with practical problem-solving.
+          </p>
+
+          <p className="about-location">
+            BENGALURU, INDIA
+          </p>
+        </motion.div>
+
+      </div>
+
+      <div className="about-qualities-heading">
+        <span>WHAT DEFINES ME</span>
+        <h2>Beyond the code.</h2>
+      </div>
 
       <div className="about-grid">
         {qualities.map((item, index) => (
@@ -49,6 +103,7 @@ export default function About() {
           </motion.article>
         ))}
       </div>
+
     </section>
   )
 }
